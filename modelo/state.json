@@ -13,32 +13,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-01 08:49:16",
+ "last_run": "2026-12-02 06:27:51",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 306,
+ "runs": 307,
  "ultimo_top": [
   [
+   "TRUMP",
+   0.36
+  ],
+  [
    "XMR",
-   0.271
+   0.13
+  ],
+  [
+   "PEPE",
+   0.108
   ],
   [
    "NEAR",
-   0.265
-  ],
-  [
-   "TRUMP",
-   0.245
-  ],
-  [
-   "INJ",
-   0.212
+   0.089
   ],
   [
    "ENA",
-   0.176
+   0.075
   ]
  ],
  "n_puntuados": 41
