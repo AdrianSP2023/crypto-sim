@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-15 06:00:10",
+ "last_run": "2026-12-16 01:59:27",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 332,
+ "runs": 333,
  "ultimo_top": [
   [
-   "XMR",
-   0.321
+   "ALGO",
+   0.267
   ],
   [
    "NEAR",
-   0.302
+   0.17
   ],
   [
-   "KAS",
-   0.289
+   "TRUMP",
+   0.157
   ],
   [
-   "ALGO",
-   0.204
+   "ICP",
+   0.143
   ],
   [
-   "INJ",
-   0.167
+   "CRV",
+   0.108
   ]
  ],
  "n_puntuados": 41
