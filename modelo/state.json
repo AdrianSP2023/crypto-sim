@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-17 09:10:14",
+ "last_run": "2026-12-17 16:12:29",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 337,
+ "runs": 338,
  "ultimo_top": [
   [
    "ENA",
-   0.324
+   0.467
   ],
   [
-   "TON",
-   0.263
+   "FET",
+   0.323
   ],
   [
-   "TRUMP",
-   0.261
+   "ETH",
+   0.265
   ],
   [
-   "FIL",
-   0.258
+   "ALGO",
+   0.238
   ],
   [
-   "CRV",
-   0.248
+   "DOT",
+   0.234
   ]
  ],
  "n_puntuados": 41
