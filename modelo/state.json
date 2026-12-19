@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-19 20:59:19",
+ "last_run": "2026-12-19 23:44:09",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 349,
+ "runs": 350,
  "ultimo_top": [
   [
    "ENA",
-   0.398
+   0.478
   ],
   [
    "VIRTUAL",
-   0.241
-  ],
-  [
-   "ICP",
-   0.236
+   0.328
   ],
   [
    "TAO",
-   0.174
+   0.196
   ],
   [
-   "PEPE",
-   0.151
+   "ICP",
+   0.195
+  ],
+  [
+   "SUI",
+   0.192
   ]
  ],
  "n_puntuados": 41
