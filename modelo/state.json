@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-18 22:35:31",
+ "last_run": "2026-12-19 01:50:38",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 344,
+ "runs": 345,
  "ultimo_top": [
   [
-   "ENA",
-   0.399
+   "VIRTUAL",
+   0.475
   ],
   [
-   "VIRTUAL",
-   0.397
+   "ENA",
+   0.275
+  ],
+  [
+   "PEPE",
+   0.246
   ],
   [
    "FIL",
-   0.346
+   0.23
   ],
   [
    "UNI",
-   0.262
-  ],
-  [
-   "AAVE",
-   0.201
+   0.176
   ]
  ],
  "n_puntuados": 41
