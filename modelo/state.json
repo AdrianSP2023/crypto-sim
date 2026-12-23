@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-23 01:55:56",
+ "last_run": "2026-12-23 08:13:02",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 363,
+ "runs": 364,
  "ultimo_top": [
   [
    "ONDO",
-   0.446
+   0.354
   ],
   [
-   "NEAR",
-   0.259
+   "ENA",
+   0.165
   ],
   [
    "ALGO",
-   0.217
+   0.134
   ],
   [
-   "TAO",
-   0.172
+   "TRUMP",
+   0.121
   ],
   [
    "FET",
-   0.165
+   0.115
   ]
  ],
  "n_puntuados": 41
