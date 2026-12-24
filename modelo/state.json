@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-24 16:58:55",
+ "last_run": "2026-12-24 21:50:31",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 369,
+ "runs": 370,
  "ultimo_top": [
   [
-   "VIRTUAL",
-   0.294
-  ],
-  [
-   "ONDO",
+   "ALGO",
    0.257
   ],
   [
-   "SPX",
-   0.247
+   "VIRTUAL",
+   0.244
   ],
   [
    "KAS",
-   0.232
+   0.242
   ],
   [
-   "ALGO",
-   0.231
+   "XMR",
+   0.182
+  ],
+  [
+   "ONDO",
+   0.141
   ]
  ],
  "n_puntuados": 41
