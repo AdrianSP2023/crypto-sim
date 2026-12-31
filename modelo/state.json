@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2026-12-31 03:20:37",
+ "last_run": "2026-12-31 11:51:30",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 394,
+ "runs": 395,
  "ultimo_top": [
   [
-   "PENGU",
-   0.211
+   "NEAR",
+   0.412
   ],
   [
-   "NEAR",
-   0.175
+   "ATOM",
+   0.405
+  ],
+  [
+   "PENGU",
+   0.309
+  ],
+  [
+   "UNI",
+   0.305
   ],
   [
    "TAO",
-   0.174
-  ],
-  [
-   "ALGO",
-   0.157
-  ],
-  [
-   "SPX",
-   0.108
+   0.272
   ]
  ],
  "n_puntuados": 41
