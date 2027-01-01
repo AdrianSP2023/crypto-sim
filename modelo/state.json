@@ -77,32 +77,32 @@
   ]
  ],
  "n_closed": 0,
- "last_run": "2027-01-01 01:07:39",
+ "last_run": "2027-01-01 09:10:54",
  "warnings": [],
  "skipped_assets": [
   "MATIC"
  ],
- "runs": 397,
+ "runs": 398,
  "ultimo_top": [
   [
-   "ONDO",
-   0.173
-  ],
-  [
-   "TAO",
-   0.147
+   "NEAR",
+   0.276
   ],
   [
    "ALGO",
-   0.13
+   0.157
   ],
   [
-   "NEAR",
-   0.119
+   "TAO",
+   0.134
   ],
   [
-   "PENGU",
-   0.106
+   "VIRTUAL",
+   0.127
+  ],
+  [
+   "ARB",
+   0.102
   ]
  ],
  "n_puntuados": 41
